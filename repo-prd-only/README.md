@@ -139,7 +139,7 @@ Mengikuti indikator pada bagian 6, ditambah:
 
 ## Link Website
 
-https://GANTI-DENGAN-LINK-WEBSITE  *(isi dengan alamat hasil deployment repo ini)*
+https://fajrii.free.nf/
 
 ## Cara Menjalankan
 
